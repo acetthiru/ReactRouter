@@ -1,0 +1,27 @@
+/* Vite's default base styles */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  background: #ffffff;
+  color: #1f2933;
+}
+
+a {
+  color: #1a73e8;
+}
+
+/* NavLink adds the class "active" */
+a.active {
+  font-weight: bold;
+  color: crimson;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+  padding: 4px 8px;
+  margin: 2px;
+}
