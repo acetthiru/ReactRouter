@@ -1,7 +1,9 @@
-import { Routes, Route, Link } from "react-router-dom";
-import R1BasicRoutes from "./examples/router/R1BasicRoutes";
 
-// HUB COMPONENT
+import { Routes, Route, Link } from "react-router-dom";
+
+import R1BasicRoutes from "./examples/router/R1BasicRoutes";
+import R2NavLinks from "./examples/router/R2NavLinks";
+
 function Hub() {
   return (
     <div>
@@ -10,26 +12,18 @@ function Hub() {
       <h3>React Router</h3>
 
       <ul>
-        {/* Router links go here */}
         <li>
-          <Link to="/r1">R1 · Basic routes</Link>
+          <Link to="/r1">R1 - Basic Routes</Link>
         </li>
-      </ul>
 
-      <h3>Context API</h3>
-      <ul>
-        {/* Context links go here */}
-      </ul>
-
-      <h3>Axios</h3>
-      <ul>
-        {/* Axios links go here */}
+        <li>
+          <Link to="/r2">R2 - NavLink</Link>
+        </li>
       </ul>
     </div>
   );
 }
 
-// APP COMPONENT
 function App() {
   return (
     <div style={{ padding: "16px" }}>
@@ -37,14 +31,17 @@ function App() {
 
       <hr />
 
-      {/* ROUTES */}
       <Routes>
         <Route path="/" element={<Hub />} />
 
-        {/* R1: Basic Routes */}
         <Route
           path="/r1/*"
           element={<R1BasicRoutes />}
+        />
+
+        <Route
+          path="/r2/*"
+          element={<R2NavLinks />}
         />
       </Routes>
     </div>
